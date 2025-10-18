@@ -1,0 +1,74 @@
+# ===============================
+# 📁 Python cache & temp files
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ===============================
+# 🧠 Machine Learning / Data files
+# ===============================
+# Ignore dlib model files (too large)
+data/data_dlib/shape_predictor_68_face_landmarks.dat
+*.h5
+*.ckpt
+*.weights
+*.pth
+*.pt
+*.npz
+*.npy
+*.pkl
+
+# ===============================
+# 🖼️ Image / Video / Output files
+# ===============================
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tiff
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.webm
+*.m4v
+
+# ===============================
+# 🧰 IDE and system files
+# ===============================
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.iml
+
+# ===============================
+# 📦 Virtual environments
+# ===============================
+venv/
+env/
+.venv/
+.env/
+*.env
+
+# ===============================
+# 🚀 Build / Distribution folders
+# ===============================
+build/
+dist/
+*.egg-info/
+*.spec
+
+# ===============================
+# ⚙️ OS-specific
+# ===============================
+ehthumbs.db
+desktop.ini
