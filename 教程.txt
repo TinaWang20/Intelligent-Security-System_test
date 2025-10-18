@@ -1,0 +1,5 @@
+1、打开cmd命令行
+2、创建虚拟环境：conda create -n py38 python=3.8
+3、在Windows下激活虚拟环境：activate py38
+4、安装包：pip install -r requirements.txt
+5、运行FaceRecUI下的runMain.py：python runMain.py

@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/newPrefix">
+        <file>images_test/result.png</file>
+        <file>images_test/back.png</file>
+        <file>images_test/light.png</file>
+        <file>images_test/run_hover.png</file>
+        <file>images_test/run_pressed.png</file>
+    </qresource>
+</RCC>
